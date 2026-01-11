@@ -1,6 +1,7 @@
 # AuthDashboard
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.13.
+Live link: https://auth-dashboard-v2.vercel.app/login
 
 ## Development server
 
